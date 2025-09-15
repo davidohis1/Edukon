@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Payments - Creator Dashboard</title>
+    <link rel="stylesheet" href="css/withdraw.css">
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel='stylesheet'>
+</head>
+<body>
+    <div class="dashboard-container">
+        <aside class="sidebar">
+            <div class="logo">
+                <a href="#">Edukon</a>
+            </div>
+            <nav class="sidebar-nav">
+                <ul>
+                    <li><a href="dashboard.html"><i class='bx bxs-dashboard'></i> Dashboard</a></li>
+                    <li><a href="addcourse.html"><i class='bx bx-plus-circle'></i> Add Course</a></li>
+                    <li><a href="managecourse.html"><i class='bx bx-book-content'></i> Manage Courses</a></li>
+                    <li><a href="#"><i class='bx bx-bar-chart-alt'></i> Statistics</a></li>
+                    <li class="active"><a href="#"><i class='bx bx-wallet'></i> Payments</a></li>
+                    <li><a href="#"><i class='bx bx-log-out-circle'></i> Logout</a></li>
+                </ul>
+            </nav>
+        </aside>
+
+        <div class="main-content">
+            <header class="dashboard-header">
+                <h1>Payments</h1>
+                <div class="user-profile">
+                    <img src="user-placeholder.jpg" alt="User Profile">
+                </div>
+            </header>
+            
+            <section class="payments-container">
+                <div class="earnings-summary">
+                    <h2>Current Earnings</h2>
+                    <div class="earning-card">
+                        <i class='bx bx-dollar-circle'></i>
+                        <div class="card-details">
+                            <span class="card-title">Available for Withdrawal</span>
+                            <span class="card-value">$1,850.50</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="withdrawal-form">
+                    <h2>Request Withdrawal</h2>
+                    <form action="#" method="post">
+                        <div class="form-group">
+                            <label for="bank-name">Bank Name</label>
+                            <input type="text" id="bank-name" name="bank-name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="account-number">Account Number</label>
+                            <input type="text" id="account-number" name="account-number" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="account-name">Account Name</label>
+                            <input type="text" id="account-name" name="account-name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="withdrawal-amount">Amount to Withdraw ($)</label>
+                            <input type="number" id="withdrawal-amount" name="withdrawal-amount" required min="10">
+                        </div>
+                        <button type="submit" class="withdraw-btn">Request Withdrawal</button>
+                    </form>
+                </div>
+            </section>
+        </div>
+    </div>
+    
+    <div class="hamburger">
+        <div class="bar"></div>
+        <div class="bar"></div>
+        <div class="bar"></div>
+    </div>
+    
+    <script src="js/manage-courses.js"></script>
+</body>
+</html>
